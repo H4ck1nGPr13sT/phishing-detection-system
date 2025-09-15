@@ -1,0 +1,1 @@
+# Moduł systemu regułowego 
